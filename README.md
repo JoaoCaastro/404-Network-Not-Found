@@ -10,7 +10,9 @@ Welcome to **404-Netowrk-Not-Found**, the only repository where the code is as l
 
 This is the digital playground/dumpster fire of two peculiar guys trying to understand how computers work without setting the house on fire. We are currently navigating the stormy seas of IT, fueled by caffeine (or not), Stack Overflow, ChatGPT, Gemini, Grok, other repos and pure confusion.
 
-If you are looking for clean architeture, best pratices, or 0(1) complexity... **you are in the wrong place.** ## 🤡 The "Team" (The Two Peculiar Guys)
+If you are looking for clean architeture, best pratices, or 0(1) complexity... **you are in the wrong place.** 
+
+## 🤡 The "Team" (The Two Peculiar Guys)
 
 We don't know what are doing, but we are doing it with confidence.
 
